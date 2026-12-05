@@ -22,8 +22,8 @@ Gem::Specification.new do |spec|
   spec.metadata = {
     "homepage_uri" => "https://deskcrew.io/integrations/jekyll",
     "documentation_uri" => "https://deskcrew.io/integrations/jekyll",
-    "source_code_uri" => "https://github.com/webmilmind1/jekyll-deskcrew",
-    "bug_tracker_uri" => "https://github.com/webmilmind1/jekyll-deskcrew/issues",
+    "source_code_uri" => "https://github.com/deskcrew-io/jekyll-deskcrew",
+    "bug_tracker_uri" => "https://github.com/deskcrew-io/jekyll-deskcrew/issues",
     "rubygems_mfa_required" => "true"
   }
   spec.files = Dir["lib/**/*.rb", "README.md", "LICENSE.txt"]
